@@ -2,11 +2,11 @@
 title: "Code of Conduct"
 ---
 
-The organizers of R Project Sprint 2026 are dedicated to providing a harassment-free conference experience for everyone regardless of age, gender, sexual orientation, disability, physical appearance, race, or religion (or lack thereof).
+The organizers of R Project Sprint 2027 are dedicated to providing a harassment-free conference experience for everyone regardless of age, gender, sexual orientation, disability, physical appearance, race, or religion (or lack thereof).
 
-All participants at R Project Sprint 2026 are required to agree to the following code of conduct.
+All participants at R Project Sprint 2027 are required to agree to the following code of conduct.
 
-The code of conduct applies to all sprint activities including social events. It extends to event-specific exchanges on social media, for instance posts tagged with the identifier of the sprint (#RSprint2026) and replies to such posts.
+The code of conduct applies to all sprint activities including social events. It extends to event-specific exchanges on social media, for instance posts tagged with the identifier of the sprint (#RSprint2027) and replies to such posts.
 
 Organizers will enforce this code throughout and expect cooperation in ensuring a safe environment for all.
 
@@ -57,7 +57,7 @@ Reports should be sent via a a direct message to the `moderators` group on the R
 \
 <!-- If you still have concerns about a conflict of interest, you are welcome to contact ... -->
 
-We will take all reports by R Project Sprint 2026 participants seriously. This includes incidents outside our spaces and at any point in time. The organizing team reserve the right to exclude people from the sprint based on their past behaviour, including behaviour outside R Project Sprint 2026 spaces and behaviour towards people who are not part of the sprint.
+We will take all reports by R Project Sprint 2027 participants seriously. This includes incidents outside our spaces and at any point in time. The organizing team reserve the right to exclude people from the sprint based on their past behaviour, including behaviour outside R Project Sprint 2027 spaces and behaviour towards people who are not part of the sprint.
 
 We will respect confidentiality requests for the purpose of protecting targets of harassing behaviour. We will not name victims without their affirmative consent. Correspondence is handled confidentially and deleted after the case is resolved. All data is stored securely, access will be limited to the members of the organizing team who receive the report.
 
@@ -65,7 +65,7 @@ The organizing team will also provide support to victims, which may include:
 
 - providing an escort,
 
-- contacting the on-campus Security Team or off campus Emergency Services,
+- contacting the on-site security team or emergency services,
 
 or otherwise assisting those experiencing harassment to ensure that they feel safe for the duration of the conference. Assistance will only be provided with affirmative consent of the victim.
 
